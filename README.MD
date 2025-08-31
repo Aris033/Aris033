@@ -30,6 +30,18 @@
   - App de mapa para explorar ciudades y puntos de interés
 
 ---
+---
+
+### 🎮 Juegos para entretenerte un rato
+
+Porque programar mola, ¡pero también hay que jugar! Aquí voy recopilando mini-juegos hechos en JS que puedes probar directamente en el navegador:
+
+- 🐍 [Snake](https://aris033.github.io/snake) → el clásico de los Nokias, hecho a mano con HTML/JS.
+- 🧱 [Tetris](https://aris033.github.io/tetris) → encaja las piezas y evita que se acumule.
+- 🔢 [2048](https://aris033.github.io/2048) → desliza y combina números hasta llegar al mítico 2048.
+- 🎲 *más en camino…*
+
+> Todos se pueden jugar gratis desde **GitHub Pages**, sin instalaciones raras 🚀
 
 ### 🛠️ Tech Stack (selección)
 <p>
